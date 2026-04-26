@@ -1,0 +1,31 @@
+{
+  "fx": 1162.3143363156678,
+  "fy": 1162.3143363156678,
+  "cx": 639.5,
+  "cy": 359.5,
+  "R": [
+    [
+      0.9995457480124823,
+      -0.03011851411697782,
+      -0.0010829300774334479
+    ],
+    [
+      0.010658515206010483,
+      0.31965808461316975,
+      0.9474730101670669
+    ],
+    [
+      -0.028190311877849906,
+      -0.9470541610957764,
+      0.31983389793360634
+    ]
+  ],
+  "C": [
+    2.878216537660691,
+    71.27727203172634,
+    -18.293150395777896
+  ],
+  "image_width": 1280,
+  "image_height": 720,
+  "notes": "Pinhole model. R maps world (field) coords to camera coords; C is camera center in world coords. Field origin = pitch center, x along touchline, y along goal-to-goal line, z up. Units are metres."
+}
